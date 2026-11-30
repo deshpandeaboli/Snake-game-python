@@ -22,5 +22,5 @@ This is a simple Snake game where:
 3. Run the game using:
 
 ```bash
-python main.py
+python snake game.py
 ```
